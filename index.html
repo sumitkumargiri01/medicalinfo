@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthAware AI - Public Health Chatbot</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-heartbeat"></i>
+                <h1>HealthAware AI</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="about.html" target="_blank">About</a></li>
+                    <li><a href="diseases.html">Diseases</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+    </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Your AI-Powered Public Health Assistant</h1>
+                    <p>Get reliable information about diseases, symptoms, prevention, and treatment options from our intelligent chatbot.</p>
+                    <button id="startChat" class="btn-primary">Start Chatting</button>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Healthcare professional">
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <h2>Why Choose HealthAware AI?</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <i class="fas fa-robot"></i>
+                        <h3>AI-Powered</h3>
+                        <p>Advanced algorithms provide accurate and up-to-date health information.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Reliable Information</h3>
+                        <p>All information is verified by medical professionals and health organizations.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-comments"></i>
+                        <h3>24/7 Availability</h3>
+                        <p>Access health information anytime, anywhere, whenever you need it.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-user-secret"></i>
+                        <h3>Private & Secure</h3>
+                        <p>Your conversations are confidential and your data is protected.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="diseases">
+            <div class="container">
+                <h2>Learn About Common Diseases</h2>
+                <div class="disease-tabs">
+                    <button class="tab-btn active" data-tab="infectious">Infectious Diseases</button>
+                    <button class="tab-btn" data-tab="chronic">Chronic Conditions</button>
+                    <button class="tab-btn" data-tab="mental">Mental Health</button>
+                </div>
+                <div class="tab-content active" id="infectious">
+                    <div class="disease-grid">
+                        <div class="disease-card">
+                            <h3>COVID-19</h3>
+                            <p>Learn about symptoms, prevention, and treatment for COVID-19.</p>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="disease-card">
+                            <h3>Influenza</h3>
+                            <p>Information about flu symptoms, vaccines, and prevention methods.</p>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="disease-card">
+                            <h3>HIV/AIDS</h3>
+                            <p>Comprehensive information about HIV/AIDS prevention and treatment.</p>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="chronic">
+                    <div class="disease-grid">
+                        <div class="disease-card">
+                            <h3>Diabetes</h3>
+                            <p>Understanding types, symptoms, and management of diabetes.</p>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="disease-card">
+                            <h3>Heart Disease</h3>
+                            <p>Information about risk factors, prevention, and treatment.</p>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="disease-card">
+                            <h3>Cancer</h3>
+                            <p>Learn about different types, early detection, and treatment options.</p>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="mental">
+                    <div class="disease-grid">
+                        <div class="disease-card">
+                            <h3>Depression</h3>
+                            <p>Understanding symptoms, causes, and treatment for depression.</p>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="disease-card">
+                            <h3>Anxiety Disorders</h3>
+                            <p>Information about different types of anxiety and coping strategies.</p>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="disease-card">
+                            <h3>Bipolar Disorder</h3>
+                            <p>Learn about symptoms, treatment, and management of bipolar disorder.</p>
+                            <a href="#" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials">
+            <div class="container">
+                <h2>What People Say</h2>
+                <div class="testimonial-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p>HealthAware AI helped me understand my symptoms and provided guidance on when to seek medical help. It's like having a doctor available 24/7!</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+                            <div>
+                                <h4>Sarah Johnson</h4>
+                                <p>Regular User</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p>As a healthcare professional, I recommend HealthAware AI to my patients for reliable health information between appointments.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                            <div>
+                                <h4>Dr. Michael Chen</h4>
+                                <p>Healthcare Provider</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <i class="fas fa-quote-left"></i>
+                            <p>The chatbot is so easy to use and provides clear, understandable information about complex health topics.</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="User">
+                            <div>
+                                <h4>Emma Rodriguez</h4>
+                                <p>Regular User</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="container">
+                <h2>Ready to Take Control of Your Health?</h2>
+                <p>Start a conversation with our AI chatbot now and get the information you need.</p>
+                <button id="startChat2" class="btn-primary">Start Chatting Now</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <h2>HealthAware AI</h2>
+                    <p>Your AI-powered public health assistant</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Diseases</a></li>
+                            <li><a href="#">Resources</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Legal</h3>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Disclaimer</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Contact Us</h3>
+                        <ul>
+                            <li><i class="fas fa-envelope"></i> info@healthawareai.com</li>
+                            <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Health St, Medical City</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 HealthAware AI. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Modal -->
+    <div id="chatModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>HealthAware AI Chat</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="chat-container">
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message bot-message">
+                        <div class="message-content">
+                            <p>Hello! I'm HealthAware AI, your virtual health assistant. How can I help you today? You can ask me about diseases, symptoms, prevention, or general health information.</p>
+                        </div>
+                        <div class="message-time">Just now</div>
+                    </div>
+                </div>
+                <div class="chat-input">
+                    <input type="text" id="messageInput" placeholder="Type your message here...">
+                    <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
